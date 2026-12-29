@@ -1,5 +1,7 @@
 # OpenAlex MCP Server
 
+> **Project status (December 2026): No longer maintained.** This wrapper is being retired because direct access to OpenAlex through its official REST API and updated AI-agent integration guidance now meets my needs. The repository remains available for reference and forks, but no further features or fixes are planned. For new integrations, see the [official OpenAlex documentation](https://help.openalex.org/) and [API authentication guide](https://help.openalex.org/api/authentication/).
+
 Node.js MCP server using Express and Axios to proxy queries to the OpenAlex API.
 
 **Author:** Samadori H. Biaou <hbiaou@gmail.com>
